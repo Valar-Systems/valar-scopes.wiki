@@ -46,7 +46,18 @@ Blipscope gets its flight data from the free [OpenSky Network](https://opensky-n
 
 To use one: create an account at [opensky-network.org](https://opensky-network.org), find your **client ID** and **client secret** in your account settings, and enter them on the **[[Configuration Reference|Configuration-Reference]]** page. The secret is stored on the device and shown masked afterwards.
 
+For exactly how the daily limit translates into refresh rate — and why aircraft keep moving between updates — see **[[Flight Data and Updates]]**.
+
+## Using your own ADS-B receiver
+
+If you run your own ADS-B receiver — a Raspberry Pi with dump1090-fa, readsb, PiAware, tar1090, or an ADS-B Exchange feeder image — Blipscope can read directly from it instead of OpenSky. Local data has **no daily limit** and refreshes about once a second, so the radar is smoother and more accurate, and keeps working even if OpenSky is down.
+
+On the **[[Configuration Reference|Configuration-Reference]]** page, set **Data source** to *My own ADS-B receiver* and enter the receiver's address in **Receiver URL**. You can type just the device's IP (for example `192.168.1.50`) and Blipscope assumes the usual `/data/aircraft.json` path, or paste the full URL if yours serves it elsewhere. dump1090-fa / PiAware serve the feed on **port 8080**, so use `http://<receiver-ip>:8080` for those. The receiver must be on the same network as Blipscope.
+
+See **[[Flight Data and Updates]]** for how the two sources compare.
+
 ## Related
 
 - **[[Configuration Reference]]** — all settings
+- **[[Flight Data and Updates]]** — data sources, limits, and update behaviour
 - **[[Firmware Updates]]** — how the device stays current

@@ -16,6 +16,7 @@ This wiki is the full reference for everything Blipscope does. Use the sidebar, 
 | ⚙️ | **[[Configuration Reference]]** — every setting, accessible from any browser on your network |
 | ⬆️ | **[[Firmware Updates]]** — devices update themselves over the air from GitHub Releases |
 | 🌐 | **[[Network and Setup]]** — first-boot WiFi setup, per-device naming, multi-device support, and OpenSky accounts |
+| 🛰️ | **[[Flight Data and Updates]]** — where the data comes from, how often the radar refreshes, and how aircraft positions are predicted between updates |
 
 ## New here?
 

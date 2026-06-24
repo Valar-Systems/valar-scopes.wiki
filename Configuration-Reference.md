@@ -23,6 +23,15 @@ Changes are applied **live** — Blipscope re-reads its settings as soon as you 
 | **Latitude / Longitude** | The centre point of your radar. Used for plotting, distance/bearing, and the solar [[auto-dim|Clock-and-Brightness]]. |
 | **Radius** | How far the scan reaches, in **km** or **miles** (pick the unit alongside the value). Capped at ~222 km / 138 mi — a 2° scan box — to stay within OpenSky's rate limits. Switching units converts the value automatically. |
 
+### Data source
+
+| Setting | Description |
+|---|---|
+| **Data source** | Where flight data comes from: **OpenSky Network** (the cloud default) or **My own ADS-B receiver** on your network. |
+| **Receiver URL** | Only used for a local receiver: its address, e.g. `192.168.1.50` or a full `http://192.168.1.50:8080/data/aircraft.json`. |
+
+A local receiver has no daily limit and updates about once a second. See **[[Flight Data and Updates]]** for how the sources compare and **[[Network and Setup]]** for setup.
+
 ### OpenSky API
 
 | Setting | Description |
@@ -30,7 +39,7 @@ Changes are applied **live** — Blipscope re-reads its settings as soon as you 
 | **OpenSky API Client ID** | Your OpenSky client ID (optional). |
 | **OpenSky API Client Secret** | Your OpenSky client secret (optional). Stored on the device and shown masked when you reload the page. |
 
-An OpenSky account is free and raises your request limit from 400 to 4,000 per day, making the live view far more responsive. See **[[Network and Setup]]** for details.
+An OpenSky account is free and raises your request limit from 400 to 4,000 per day, making the live view far more responsive — see **[[Flight Data and Updates]]** for what that means in practice, and **[[Network and Setup]]** to set one up.
 
 ### Display toggles
 

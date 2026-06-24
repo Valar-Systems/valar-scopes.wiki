@@ -13,6 +13,7 @@
 **Reference**
 - [[Configuration Reference]]
 - [[Network and Setup]]
+- [[Flight Data and Updates]]
 - [[Assembly]]
 
 ---

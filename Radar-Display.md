@@ -1,6 +1,6 @@
 # Radar Display
 
-The radar is Blipscope's main screen: a top-down view centred on your location, with every aircraft currently in range plotted around you in real time. Position data is refreshed continuously from the [OpenSky Network](https://opensky-network.org), and between updates each aircraft's position is smoothly interpolated from its last known heading and speed, so contacts glide rather than jump.
+The radar is Blipscope's main screen: a top-down view centred on your location, with every aircraft currently in range plotted around you in real time. Position data is refreshed from the [OpenSky Network](https://opensky-network.org) or your own ADS-B receiver, and between updates each aircraft's position is smoothly interpolated from its last known heading and speed, so contacts glide rather than jump. See **[[Flight Data and Updates]]** for how often that happens and why.
 
 Most of the elements below can be toggled individually from the **[[Configuration Reference|Configuration-Reference]]** page.
 
