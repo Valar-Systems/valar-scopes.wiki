@@ -59,8 +59,11 @@ When a real update finally arrives, Blipscope doesn't snap the aircraft to its n
 
 If you run your own ADS-B receiver, pointing Blipscope at it removes the daily limit entirely and refreshes about once a second — the smoothest and most accurate option, and it keeps working even if OpenSky is unavailable. The altitudes and speeds your receiver reports (in feet and knots) are converted automatically so the display matches everything else. See **[[Network and Setup]]** for how to switch the **Data source** to your receiver and enter its address.
 
+Don't have a receiver yet? **[[Choosing an ADS-B Receiver]]** is a shopping guide for building one — which dongle and antenna to buy, and what software to flash.
+
 ## Related
 
 - **[[Network and Setup]]** — OpenSky accounts, and pointing Blipscope at your own receiver
+- **[[Choosing an ADS-B Receiver]]** — which dongle, antenna, and software to buy for the DIY path
 - **[[Configuration Reference]]** — the Data source, radius, and OpenSky settings
 - **[[Radar Display]]** — what the moving markers mean

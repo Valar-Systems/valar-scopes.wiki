@@ -54,10 +54,11 @@ If you run your own ADS-B receiver — a Raspberry Pi with dump1090-fa, readsb, 
 
 On the **[[Configuration Reference|Configuration-Reference]]** page, set **Data source** to *My own ADS-B receiver* and enter the receiver's address in **Receiver URL**. You can type just the device's IP (for example `192.168.1.50`) and Blipscope assumes the usual `/data/aircraft.json` path, or paste the full URL if yours serves it elsewhere. dump1090-fa / PiAware serve the feed on **port 8080**, so use `http://<receiver-ip>:8080` for those. The receiver must be on the same network as Blipscope.
 
-See **[[Flight Data and Updates]]** for how the two sources compare.
+See **[[Flight Data and Updates]]** for how the two sources compare, or **[[Choosing an ADS-B Receiver]]** if you don't have a receiver yet and want to build one.
 
 ## Related
 
 - **[[Configuration Reference]]** — all settings
 - **[[Flight Data and Updates]]** — data sources, limits, and update behaviour
+- **[[Choosing an ADS-B Receiver]]** — buying guide for the DIY receiver path
 - **[[Firmware Updates]]** — how the device stays current

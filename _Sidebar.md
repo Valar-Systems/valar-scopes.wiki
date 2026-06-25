@@ -14,6 +14,7 @@
 - [[Configuration Reference]]
 - [[Network and Setup]]
 - [[Flight Data and Updates]]
+- [[Choosing an ADS-B Receiver]]
 - [[Assembly]]
 
 ---

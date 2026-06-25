@@ -17,6 +17,7 @@ This wiki is the full reference for everything Blipscope does. Use the sidebar, 
 | ⬆️ | **[[Firmware Updates]]** — devices update themselves over the air from GitHub Releases |
 | 🌐 | **[[Network and Setup]]** — first-boot WiFi setup, per-device naming, multi-device support, and OpenSky accounts |
 | 🛰️ | **[[Flight Data and Updates]]** — where the data comes from, how often the radar refreshes, and how aircraft positions are predicted between updates |
+| 🛒 | **[[Choosing an ADS-B Receiver]]** — shopping guide for running your own local receiver: which dongle, antenna, and software to buy |
 
 ## New here?
 
