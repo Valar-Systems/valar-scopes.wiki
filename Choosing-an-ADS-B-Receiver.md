@@ -41,6 +41,22 @@ It's frequently out of stock, so don't wait on it if the Nooelec combo is availa
 
 > 📡 **Antenna height and sky view beat everything else.** A cheap antenna in an attic or an upstairs window will out-range an expensive one sitting on your desk. Get the antenna as high and as unobstructed as you reasonably can before spending more on hardware.
 
+## Getting the antenna to a window
+
+Since sky view matters most, you'll usually want the antenna at a window while the Pi lives somewhere convenient. The instinct is to buy an antenna with a long cable — but at 1090 MHz that's the wrong move.
+
+> ⚠️ **Long coax kills your signal.** The thin coax on mag-mount/window antennas (RG174) loses roughly **~1 dB per metre** at 1090 MHz. A 5 m run can throw away ~5 dB — wiping out the gain you got from the better location. You'd be moving the antenna to a good spot and then leaking the signal back out in the cable.
+
+The fix: **move the radio to the antenna, not the antenna to the radio.** Keep the RF cable short and extend on the USB side instead.
+
+| Approach | Verdict |
+|---|---|
+| Long antenna coax to the window, Pi/dongle far away | ❌ Lossy — defeats the purpose |
+| Short antenna + a **USB extension** so the *dongle* sits at the window | ✅ Best. USB loss is negligible vs. coax (use a powered/active cable beyond ~5 m) |
+| Long coax **only if** you add a filtered LNA (e.g. Nooelec SAWbird+ / LaNA) at the antenna | ✅ Works — amplify *before* the cable loss; for outdoor/high runs |
+
+A short built-in cable (≈2–3 m, like the FlightAware indoor antenna's) is a fine middle ground — long enough to reach a nearby window, short enough that the loss is small. Beyond that, reach for a USB extension rather than a longer antenna cable.
+
 ## Software: the quickest path
 
 Flash the **[PiAware](https://www.flightaware.com/adsb/piaware/) SD-card image** to your Pi. It bundles `dump1090-fa`, which serves exactly the feed Blipscope reads, and it earns you a free FlightAware account for feeding (which also bumps your OpenSky-style perks if you feed there too).
