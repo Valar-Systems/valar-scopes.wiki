@@ -18,7 +18,9 @@ The monitor cycles automatically through the screens below, pausing on whichever
 | **🛩️ Command post** | Whether an airborne command post (E-4B "Nightwatch" / E-6B Mercury) is currently broadcasting — its type, callsign, and rough bearing/distance when a position is known. See below. |
 | **📻 Propagation** | The best HFGCS frequency to listen on right now and why, plus the solar flux index and K-index. Credits the solar-data source. |
 | **🚀 ICBM window** | The next scheduled missile-test ("Glory Trip") window — designation, a live **T‑** countdown to the window opening, and the site. Hidden when nothing is upcoming. |
-| **🕑 Zulu clock** | The idle screen: a six-digit red seven-segment **UTC** clock (HH:MM:SS, 24-hour), drawn as real segments so it reads like an LED panel. Honours the [[auto-dim|Clock-and-Brightness]] at night. |
+| **🕑 Zulu clock** | The idle screen — a six-digit red seven-segment **UTC** clock (HH:MM:SS, 24-hour), drawn as real segments so it reads like an LED panel. Honours the [auto-dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness) at night, the same as the radar. Between ticks it can also rotate a brief ambient stat — today's EAM count and the longest quiet gap — and an optional bundled "this day in strategic history" line. |
+
+*An experimental number-stations / shortwave-oddities screen also exists as a backend source, wired up but disabled by default.*
 
 ## 🛩️ Command-post watch
 
@@ -54,7 +56,7 @@ Everything is set from the same web page as the radar — **[[Configuration Refe
 | Setting | Description |
 |---|---|
 | **EAM feed base URL** | The backend the device polls. |
-| **Latitude / Longitude** | Optional — used for the propagation day/night localisation, the command-post bearing/distance, and the solar [[auto-dim|Clock-and-Brightness]]. |
+| **Latitude / Longitude** | Optional — used for the propagation day/night localisation, the command-post bearing/distance, and the solar [auto-dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness). |
 | **Command-post source** | *adsb.lol via the feed* (default) or *OpenSky — your account*, with the OpenSky client ID / secret and ICAO24 watchlist shown when OpenSky is selected. |
 | **ntfy.sh topic + triggers** | Phone-alert topic and the three per-trigger toggles. |
 | **Palette** | Green or amber command-console colours. |
