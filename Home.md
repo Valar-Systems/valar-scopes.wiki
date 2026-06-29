@@ -19,6 +19,12 @@ This wiki is the full reference for everything Blipscope does. Use the sidebar, 
 | 🛰️ | **[[Flight Data and Updates]]** — where the data comes from, how often the radar refreshes, and how aircraft positions are predicted between updates |
 | 🛒 | **[[Choosing an ADS-B Receiver]]** — shopping guide for running your own local receiver: which dongle, antenna, and software to buy |
 
+## Also: the EAM Monitor
+
+Blipscope has a second personality. Flash the **EAM monitor** firmware and the same device becomes a desk readout for HFGCS [Emergency Action Messages](https://en.wikipedia.org/wiki/Emergency_Action_Message) — a scrolling ticker, an activity gauge, Skyking codewords, an airborne-command-post watch, HF propagation, and an idle Zulu clock. It reuses the same Wi-Fi setup, web config, alerts, and over-the-air updates.
+
+### 👉 **[[EAM Monitor]]**
+
 ## New here?
 
 1. **[[Network and Setup]]** — get your Blipscope onto WiFi and pointed at your location.

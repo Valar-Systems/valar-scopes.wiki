@@ -17,5 +17,8 @@
 - [[Choosing an ADS-B Receiver]]
 - [[Assembly]]
 
+**EAM Monitor**
+- [[EAM Monitor]]
+
 ---
 [Get a kit](https://valarsystems.com/products/blipscope)
