@@ -18,7 +18,7 @@ The monitor cycles automatically through the screens below, pausing on whichever
 | **✨ Splash** | A starfield welcome card ("**SPACESCOPE** — a desk window into everything above you") shown on a cold start, only until the first live feed lands. |
 | **🕑 Zulu clock** | The idle screen — a **UTC** clock (HH:MM:SS, 24‑hour). Honours the [auto‑dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness) at night, the same as the radar. |
 
-> **On the roadmap.** Spacescope is built so each new screen is purely additive — a feed plus a draw routine. Planned additions include a **Deep Space Network** "who's talking to which probe right now" board, **Voyager** distance‑from‑Earth, **solar‑flare** (GOES X‑ray) activity, and **ISS visible‑pass** predictions for your location.
+> **Beyond the five above.** Spacescope is built so each new screen is purely additive — a feed plus a draw routine — and a whole console has since landed: a **Deep Space Network** "who's talking to which probe right now" board, **deep‑space‑probe** distances (Voyager and friends), **solar‑flare** (GOES X‑ray) activity, **ISS visible‑pass** predictions, a **star map**, **asteroid** flybys, **Moon** phase, and **eclipse** countdowns. (This page documents the core five in detail; the rest follow the same swipe‑to‑navigate model.) Next on the roadmap: a **Skywatch** sky‑dome plotting *every* satellite passing overhead — bright passes and Starlink trains, not just the ISS — from the same on‑device orbital propagator the ISS‑pass screen already uses.
 
 ## 🚨 Alerts
 
