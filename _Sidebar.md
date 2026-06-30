@@ -6,6 +6,8 @@
 - 📡 Aviation *(feature pages below)*
 - 📟 [[STRATCOM Edition|EAM Monitor]]
 - 🛰️ [[Space Edition]]
+- 🌐 [[Seismic Edition]]
+- 🐦 [[Birding Edition]]
 
 **Aviation features**
 - [[Radar Display]]
