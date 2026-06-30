@@ -1,6 +1,6 @@
-# EAM Monitor
+# STRATCOM Edition (EAM Monitor)
 
-Blipscope can also run as an **EAM monitor** — a desk readout for the U.S. Air Force [High Frequency Global Communications System (HFGCS)](https://en.wikipedia.org/wiki/High_Frequency_Global_Communications_System) and the **Emergency Action Messages (EAMs)** and **Skyking** broadcasts that move across it. Instead of plotting aircraft, the screen becomes a command-console display of the latest traffic, how busy the net is, recent Skyking codewords, HF propagation, and more.
+The **STRATCOM Edition** turns Blipscope into an **EAM monitor** — a desk readout for the U.S. Air Force [High Frequency Global Communications System (HFGCS)](https://en.wikipedia.org/wiki/High_Frequency_Global_Communications_System) and the **Emergency Action Messages (EAMs)** and **Skyking** broadcasts that move across it. (STRATCOM — [U.S. Strategic Command](https://en.wikipedia.org/wiki/United_States_Strategic_Command) — is the authority these messages are issued under.) Instead of plotting aircraft, the screen becomes a command-console display of the latest traffic, how busy the net is, recent Skyking codewords, HF propagation, and more.
 
 It's a **separate firmware build** for the same Blipscope hardware: flash the EAM firmware and the device boots into the monitor instead of the radar. Everything else you already know carries over — Wi-Fi setup, the web config page, persistent storage, over-the-air updates, and ntfy alerts. The big round AMOLED is its natural home, but it scales to any Blipscope display.
 

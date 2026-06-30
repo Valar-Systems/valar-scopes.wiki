@@ -1,10 +1,20 @@
 # Blipscope Wiki
 
-**Blipscope** is a tiny open-source flight radar for your desk. It sits on a 1.28" round touchscreen and shows live aircraft around your location in real time — pulled from public ADS-B data — so you can glance over and see what's flying overhead, where it came from, and where it's going.
+**Blipscope** is a tiny open-source desk gadget: an ESP32-S3 driving a round touch display. One piece of hardware, but several **Editions** — each a separate firmware that turns the same screen into a window onto a different stream of live data, and pings your phone when something notable happens. They all share the same Wi‑Fi setup, web config page, persistent storage, over‑the‑air updates, and ntfy alerts; you just flash the Edition you want.
 
 This wiki is the full reference for everything Blipscope does. Use the sidebar, or jump in below.
 
-## Features at a glance
+## The Editions
+
+| | Edition | What it shows |
+|---|---|---|
+| 📡 | **Aviation Edition** *(the original)* | A live **flight radar** — aircraft plotted around your location from public ADS‑B data, with tap‑to‑inspect detail cards, a spotting logbook, and overhead alerts. The feature pages below cover it in full. |
+| 📟 | **[[STRATCOM Edition\|EAM Monitor]]** | An **HFGCS Emergency Action Message** monitor — a command‑console ticker of nuclear‑command traffic, an activity gauge, Skyking codewords, an airborne‑command‑post watch, HF propagation, and ICBM‑test windows. |
+| 🛰️ | **[[Space Edition]]** | **Spacescope** — live space data: the **ISS** ground track, a **T‑minus countdown** to the next rocket launch, and a **geomagnetic aurora gauge**, straight from free public space APIs. |
+
+*More editions are on the roadmap — see the [README](https://github.com/Valar-Systems/Blipscope#more-editions-on-the-way).*
+
+## Aviation Edition — features at a glance
 
 | | Feature |
 |---|---|
@@ -19,21 +29,22 @@ This wiki is the full reference for everything Blipscope does. Use the sidebar, 
 | 🛰️ | **[[Flight Data and Updates]]** — where the data comes from, how often the radar refreshes, and how aircraft positions are predicted between updates |
 | 🛒 | **[[Choosing an ADS-B Receiver]]** — shopping guide for running your own local receiver: which dongle, antenna, and software to buy |
 
-## Also: the EAM Monitor
+## The other editions
 
-Blipscope has a second personality. Flash the **EAM monitor** firmware and the same device becomes a desk readout for HFGCS [Emergency Action Messages](https://en.wikipedia.org/wiki/Emergency_Action_Message) — a scrolling ticker, an activity gauge, Skyking codewords, an airborne-command-post watch, HF propagation, and an idle Zulu clock. It reuses the same Wi-Fi setup, web config, alerts, and over-the-air updates.
+- **📟 [[STRATCOM Edition|EAM Monitor]]** — the HFGCS / Emergency Action Message console. Its screens, the command‑post watch, alerts, and config are all on its own page.
+- **🛰️ [[Space Edition]]** — Spacescope. The ISS tracker, launch countdown, aurora gauge, alerts, and config are on its own page.
 
-### 👉 **[[EAM Monitor]]**
+Both reuse the same Wi‑Fi setup, web config, alerts, and over‑the‑air updates documented in the reference pages.
 
 ## New here?
 
 1. **[[Network and Setup]]** — get your Blipscope onto WiFi and pointed at your location.
 2. **[[Configuration Reference]]** — tune the display and data options to taste.
-3. Browse the feature pages above to discover everything it can do.
+3. Browse the feature pages above (Aviation), or the **[[STRATCOM Edition|EAM Monitor]]** / **[[Space Edition]]** pages, to discover everything your Edition can do.
 
 ## Get a Blipscope
 
-The easiest way to build one is a kit, which includes the display module and the redesigned enclosure parts in one box.
+The easiest way to build one is a kit, which includes the display module and the redesigned enclosure parts in one box. The hardware is the same across editions — you choose which edition to run by the firmware you flash.
 
 ### 👉 [Order a Blipscope kit from Valar Systems](https://valarsystems.com/products/blipscope)
 
