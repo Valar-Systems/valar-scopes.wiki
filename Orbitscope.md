@@ -1,10 +1,10 @@
-# Space Edition (Spacescope)
+# Orbitscope (Space)
 
-Blipscope can also run as **Spacescope** — a desk window onto live **space data**. Instead of plotting aircraft, the round screen becomes a small mission console that cycles through a whole rack of glanceable readouts: where the **ISS** is right now and when it next passes over *you*, a **T‑minus countdown** to the next rocket launch, live **space‑weather** dials (solar wind, Kp, NOAA scales, X‑ray flares, aurora odds for your latitude), **deep‑space** boards (which NASA dish is talking to which probe, how far Voyager is), and a set of **computed‑on‑device** sky almanacs (a star map for your location, Moon phase, the next eclipse and meteor shower).
+Your Valar Scope can also run as **Orbitscope** — a desk window onto live **space data**. Instead of plotting aircraft, the round screen becomes a small mission console that cycles through a whole rack of glanceable readouts: where the **ISS** is right now and when it next passes over *you*, a **T‑minus countdown** to the next rocket launch, live **space‑weather** dials (solar wind, Kp, NOAA scales, X‑ray flares, aurora odds for your latitude), **deep‑space** boards (which NASA dish is talking to which probe, how far Voyager is), and a set of **computed‑on‑device** sky almanacs (a star map for your location, Moon phase, the next eclipse and meteor shower).
 
-It's a **separate firmware build** for the same Blipscope hardware: flash the Spacescope firmware and the device boots into the space monitor instead of the radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts. The big round AMOLED is its natural home.
+It's a **separate firmware build** for the same Valar Scopes hardware: flash the Orbitscope firmware and the device boots into the space monitor instead of the radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts. The big round AMOLED is its natural home.
 
-> **Where the data comes from.** Spacescope talks **directly to free, public space APIs** — there is **no backend and no API key baked in**. The live feeds are: the ISS position and orbit from [wheretheiss.at](https://wheretheiss.at); the next launches from [RocketLaunch.Live](https://www.rocketlaunch.live); the Kp index, solar wind, NOAA storm scales, and GOES X‑ray flares from [NOAA SWPC](https://www.swpc.noaa.gov); which dish is talking to which probe from [NASA's Deep Space Network](https://eyes.nasa.gov/dsn/); probe distances from [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/); near‑Earth close approaches from the [JPL CAD API](https://ssd-api.jpl.nasa.gov/doc/cad.html); and the crew roster from a public [people‑in‑space](https://github.com/corquaid/international-space-station-APIs) mirror. Several screens need **no feed at all** — the star map, Moon phase, eclipse, meteor‑shower, cosmic‑clock, and next‑ISS‑pass screens are all computed on‑device from the NTP clock and your configured location (the ISS pass via an on‑board SGP4 propagator). It polls gently — one request in flight at a time, each feed on its own timer with exponential backoff — and keeps the last good reading, so a momentary network hiccup never blanks a screen. An optional Valar space‑feed backend can be set by URL in config, but it's empty by default.
+> **Where the data comes from.** Orbitscope talks **directly to free, public space APIs** — there is **no backend and no API key baked in**. The live feeds are: the ISS position and orbit from [wheretheiss.at](https://wheretheiss.at); the next launches from [RocketLaunch.Live](https://www.rocketlaunch.live); the Kp index, solar wind, NOAA storm scales, and GOES X‑ray flares from [NOAA SWPC](https://www.swpc.noaa.gov); which dish is talking to which probe from [NASA's Deep Space Network](https://eyes.nasa.gov/dsn/); probe distances from [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/); near‑Earth close approaches from the [JPL CAD API](https://ssd-api.jpl.nasa.gov/doc/cad.html); and the crew roster from a public [people‑in‑space](https://github.com/corquaid/international-space-station-APIs) mirror. Several screens need **no feed at all** — the star map, Moon phase, eclipse, meteor‑shower, cosmic‑clock, and next‑ISS‑pass screens are all computed on‑device from the NTP clock and your configured location (the ISS pass via an on‑board SGP4 propagator). It polls gently — one request in flight at a time, each feed on its own timer with exponential backoff — and keeps the last good reading, so a momentary network hiccup never blanks a screen. An optional Valar space‑feed backend can be set by URL in config, but it's empty by default.
 
 ## 🖥️ The screens
 
@@ -52,13 +52,13 @@ The monitor **auto‑rotates** through the screens below, pausing on whichever y
 |---|---|---|
 | **Cosmic clocks** | An exotic time readout cycling three faces: **sidereal time** (local when a location is set, else Greenwich), **Mars time** (MTC + Mars Sol Date), and the **Julian date**. | On‑device from the clock + your location |
 | **Zulu (UTC) clock** | The idle screen — a large **UTC** clock (HH:MM:SS, 24‑hour). Honours the night [auto‑dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness), the same as the radar. Always available, so the rotation is never empty. | On‑device (NTP clock) |
-| **Splash** | A starfield welcome card (**SPACESCOPE — a desk window into everything above you**) shown on a cold start, only until the first live feed lands. | Static |
+| **Splash** | A starfield welcome card — *a desk window into everything above you* — shown on a cold start, only until the first live feed lands. | Static |
 
-> **On the roadmap.** Spacescope is built so each new screen is purely additive — a feed (or some on‑device math) plus a draw routine. Next up: a **Skywatch** sky‑dome plotting *every* satellite passing overhead — bright passes and Starlink trains, not just the ISS — reusing the same on‑device SGP4 propagator the *Next ISS pass* screen already runs.
+> **On the roadmap.** Orbitscope is built so each new screen is purely additive — a feed (or some on‑device math) plus a draw routine. Next up: a **Skywatch** sky‑dome plotting *every* satellite passing overhead — bright passes and Starlink trains, not just the ISS — reusing the same on‑device SGP4 propagator the *Next ISS pass* screen already runs.
 
 ## 🚨 Alerts
 
-Spacescope can push phone notifications via [ntfy](https://ntfy.sh) (see **[[Alerts and Watchlist]]** for how ntfy works). Set a topic and pick which triggers fire — each independently toggleable. All triggers are **edge‑detected and seeded at boot**, so the existing backlog never pings you, only fresh events; notifications are throttled to one every few seconds.
+Orbitscope can push phone notifications via [ntfy](https://ntfy.sh) (see **[[Alerts and Watchlist]]** for how ntfy works). Set a topic and pick which triggers fire — each independently toggleable. All triggers are **edge‑detected and seeded at boot**, so the existing backlog never pings you, only fresh events; notifications are throttled to one every few seconds.
 
 | Trigger | Fires when | Default |
 |---|---|---|
@@ -73,7 +73,7 @@ Leave the topic blank to disable **all** alerts regardless of the toggles.
 
 ## ⚙️ Configuration
 
-Everything is set from the same web page as the radar — **[[Configuration Reference]]** explains how to open it. The Spacescope build's page offers:
+Everything is set from the same web page as the radar — **[[Configuration Reference]]** explains how to open it. The Orbitscope build's page offers:
 
 | Setting | Description |
 |---|---|
@@ -83,11 +83,11 @@ Everything is set from the same web page as the radar — **[[Configuration Refe
 | **Brightness / Auto‑dim** | The same backlight and night‑dim controls as the radar — at night (sun below the horizon at your location) the brightness is cut to a fifth. |
 | **Backend base URL** *(advanced)* | Optional Valar space‑feed backend to poll instead of the public APIs. Empty by default — the device goes direct. |
 
-Changes apply live on **Save**, with no reboot — same as the radar. *(There's no API‑key field: every Spacescope source is keyless.)*
+Changes apply live on **Save**, with no reboot — same as the radar. *(There's no API‑key field: every Orbitscope source is keyless.)*
 
 ## ⬆️ Getting it & updates
 
-Spacescope is its own firmware image on its **own update channel**, so a device set up as Spacescope only ever pulls Spacescope firmware (and a radar device only pulls radar firmware) — the products never cross. Over‑the‑air updates otherwise work exactly as on the radar; see **[[Firmware Updates]]**.
+Orbitscope is its own firmware image on its **own update channel**, so a device set up as Orbitscope only ever pulls Orbitscope firmware (and a radar device only pulls radar firmware) — the products never cross. Over‑the‑air updates otherwise work exactly as on the radar; see **[[Firmware Updates]]**.
 
 ## Related
 
@@ -95,4 +95,4 @@ Spacescope is its own firmware image on its **own update channel**, so a device 
 - **[[Alerts and Watchlist]]** — how ntfy phone alerts work
 - **[[Clock and Brightness]]** — the auto‑dim the clocks honour
 - **[[Network and Setup]]** — Wi‑Fi setup
-- **[[Seismic Edition]]** · **[[Birding Edition]]** · **[[STRATCOM Edition|EAM Monitor]]** — its sibling editions
+- **[[Quakescope]]** · **[[Quillscope]]** · **[[Reelscope]]** · **[[Missileer]]** — its sibling editions

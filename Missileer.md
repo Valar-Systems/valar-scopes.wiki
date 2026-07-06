@@ -1,8 +1,8 @@
-# STRATCOM Edition (EAM Monitor)
+# Missileer (HFGCS / EAM Monitor)
 
-The **STRATCOM Edition** turns Blipscope into an **EAM monitor** — a desk readout for the U.S. Air Force [High Frequency Global Communications System (HFGCS)](https://en.wikipedia.org/wiki/High_Frequency_Global_Communications_System) and the **Emergency Action Messages (EAMs)** and **Skyking** broadcasts that move across it. (STRATCOM — [U.S. Strategic Command](https://en.wikipedia.org/wiki/United_States_Strategic_Command) — is the authority these messages are issued under.) Instead of plotting aircraft, the screen becomes a command-console display of the latest traffic, how busy the net is, recent Skyking codewords, HF propagation, military air activity, and more.
+The **Missileer** turns your Valar Scope into an **EAM monitor** — a desk readout for the U.S. Air Force [High Frequency Global Communications System (HFGCS)](https://en.wikipedia.org/wiki/High_Frequency_Global_Communications_System) and the **Emergency Action Messages (EAMs)** and **Skyking** broadcasts that move across it. (STRATCOM — [U.S. Strategic Command](https://en.wikipedia.org/wiki/United_States_Strategic_Command) — is the authority these messages are issued under.) Instead of plotting aircraft, the screen becomes a command-console display of the latest traffic, how busy the net is, recent Skyking codewords, HF propagation, military air activity, and more.
 
-It's a **separate firmware build** for the same Blipscope hardware: flash the EAM firmware and the device boots into the monitor instead of the radar. Everything else you already know carries over — Wi-Fi setup, the web config page, persistent storage, over-the-air updates, and ntfy alerts. The big round AMOLED is its natural home, but it scales to any Blipscope display.
+It's a **separate firmware build** for the same Valar Scopes hardware: flash the Missileer firmware and the device boots into the monitor instead of the radar. Everything else you already know carries over — Wi-Fi setup, the web config page, persistent storage, over-the-air updates, and ntfy alerts. The big round AMOLED is its natural home, but it scales to any Valar Scopes display.
 
 > **Where the data comes from.** The EAM build is feed-agnostic: it polls one backend service (the *valar-eam-feed*, set by URL in config) that has already collected and normalised the data, over a handful of endpoints — `/eam/latest`, `/eam/skykings`, `/eam/tempo`, `/eam/stats`, `/eam/codewords`, `/propagation`, `/launches/icbm`, and `/status/milair`. The device itself doesn't run an SDR or decode HF — it displays what the feed reports. Each endpoint has its own polling interval, bounded retention, and exponential backoff (capped at 10 minutes) that keeps the last good data on screen through a hiccup. The one exception to "feed-agnostic" is the optional [command-post watch](#-command-post-watch), which can query your own OpenSky account **directly** from the device.
 
@@ -79,4 +79,4 @@ The EAM monitor is its own firmware image on its **own update channel** (`firmwa
 - **[[Alerts and Watchlist]]** — how ntfy phone alerts work
 - **[[Clock and Brightness]]** — the auto-dim the Zulu clock honours
 - **[[Network and Setup]]** — Wi-Fi setup and OpenSky accounts
-- **[[Space Edition]]** · **[[Seismic Edition]]** · **[[Birding Edition]]** — its sibling editions
+- **[[Orbitscope]]** · **[[Quakescope]]** · **[[Quillscope]]** · **[[Reelscope]]** — its sibling editions

@@ -1,15 +1,16 @@
-### Blipscope
+### Valar Scopes
 
 **[[Home]]**
 
 **Editions**
-- 📡 Aviation *(feature pages below)*
-- 📟 [[STRATCOM Edition|EAM Monitor]]
-- 🛰️ [[Space Edition]]
-- 🌐 [[Seismic Edition]]
-- 🐦 [[Birding Edition]]
+- 📡 Blipscope *(Aviation — feature pages below)*
+- 📟 [[Missileer]]
+- 🛰️ [[Orbitscope]]
+- 🌐 [[Quakescope]]
+- 🐦 [[Quillscope]]
+- 🎣 [[Reelscope]]
 
-**Aviation features**
+**Blipscope (Aviation) features**
 - [[Radar Display]]
 - [[Aircraft Details]]
 - [[Screens and Gestures]]

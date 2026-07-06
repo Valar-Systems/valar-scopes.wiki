@@ -1,14 +1,14 @@
-# Birding Edition
+# Quillscope (Birding)
 
-Blipscope can also run as a desk window onto the **birds being reported near you** — live from the **[Cornell Lab eBird API](https://ebird.org)**. It's a **hybrid** of the two Blipscope interface styles: a tap‑to‑inspect **radar** *and* a set of **rotating data screens**, so you can glance at a ticker of recent rarities or tap a blip on the map for the details.
+Your Valar Scope can also run as a desk window onto the **birds being reported near you** — live from the **[Cornell Lab eBird API](https://ebird.org)**. It's a **hybrid** of the two Valar Scopes interface styles: a tap‑to‑inspect **radar** *and* a set of **rotating data screens**, so you can glance at a ticker of recent rarities or tap a blip on the map for the details.
 
-It's a **separate firmware build** for the same Blipscope hardware: flash the Birding firmware and the device boots into the sightings monitor instead of the radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts.
+It's a **separate firmware build** for the same Valar Scopes hardware: flash the Quillscope firmware and the device boots into the sightings monitor instead of the radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts.
 
-> **Bring your own key.** eBird's API is free, but each device uses **your own token** — it is **never baked into the firmware**. Create one at [ebird.org/api/keygen](https://ebird.org/api/keygen), then enter it on the config page; it's masked once saved (the same way the Aviation Edition handles your OpenSky secret). **Nothing is polled until a token *and* a location are set** — until then the device shows a friendly setup prompt. The device queries eBird directly; there is no backend.
+> **Bring your own key.** eBird's API is free, but each device uses **your own token** — it is **never baked into the firmware**. Create one at [ebird.org/api/keygen](https://ebird.org/api/keygen), then enter it on the config page; it's masked once saved (the same way Blipscope, the Aviation edition, handles your OpenSky secret). **Nothing is polled until a token *and* a location are set** — until then the device shows a friendly setup prompt. The device queries eBird directly; there is no backend.
 
 ## 🖥️ The screens
 
-The Birding Edition combines both Blipscope navigation styles. Screens **auto‑rotate** on a dwell timer (skipping any feed that has no data yet), and you can also **swipe** left/right by hand. On the radar and notable screens, **tap a bird** to open its detail card.
+Quillscope combines both Valar Scopes navigation styles. Screens **auto‑rotate** on a dwell timer (skipping any feed that has no data yet), and you can also **swipe** left/right by hand. On the radar and notable screens, **tap a bird** to open its detail card.
 
 | Screen | What it shows |
 |---|---|
@@ -22,7 +22,7 @@ The Birding Edition combines both Blipscope navigation styles. Screens **auto‑
 
 ## 🚨 Alerts
 
-The Birding Edition can push phone notifications via [ntfy](https://ntfy.sh) (see **[[Alerts and Watchlist]]** for how ntfy works). Set a topic and pick which triggers fire — each independently toggleable, and **seeded at boot** (via a seen‑species set) so the existing backlog never pings you, only fresh sightings:
+Quillscope can push phone notifications via [ntfy](https://ntfy.sh) (see **[[Alerts and Watchlist]]** for how ntfy works). Set a topic and pick which triggers fire — each independently toggleable, and **seeded at boot** (via a seen‑species set) so the existing backlog never pings you, only fresh sightings:
 
 - **Notable / rare sighting nearby** — a notable bird is reported within your radius.
 - **Target species appears** — one of your watchlist species turns up nearby.
@@ -31,7 +31,7 @@ Leave the topic blank to disable all alerts.
 
 ## ⚙️ Configuration
 
-Everything is set from the same web page as the radar — **[[Configuration Reference]]** explains how to open it. The Birding build's page offers:
+Everything is set from the same web page as the radar — **[[Configuration Reference]]** explains how to open it. The Quillscope build's page offers:
 
 | Setting | Description |
 |---|---|
@@ -47,7 +47,7 @@ Changes apply live on **Save**, with no reboot — same as the radar.
 
 ## ⬆️ Getting it & updates
 
-The Birding Edition is its own firmware image on its **own update channel**, so a device set up as Birding only ever pulls Birding firmware (and a radar device only pulls radar firmware) — the products never cross. Over‑the‑air updates otherwise work exactly as on the radar; see **[[Firmware Updates]]**.
+Quillscope is its own firmware image on its **own update channel**, so a device set up as Quillscope only ever pulls Quillscope firmware (and a radar device only pulls radar firmware) — the products never cross. Over‑the‑air updates otherwise work exactly as on the radar; see **[[Firmware Updates]]**.
 
 ## Related
 
@@ -56,4 +56,4 @@ The Birding Edition is its own firmware image on its **own update channel**, so 
 - **[[Screens and Gestures]]** — the swipe/tap model this edition shares with the radar
 - **[[Clock and Brightness]]** — the auto‑dim this edition honours
 - **[[Network and Setup]]** — Wi‑Fi setup
-- **[[Seismic Edition]]** · **[[Space Edition]]** · **[[STRATCOM Edition|EAM Monitor]]** — its sibling editions
+- **[[Quakescope]]** · **[[Orbitscope]]** · **[[Reelscope]]** · **[[Missileer]]** — its sibling editions

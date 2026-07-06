@@ -1,14 +1,14 @@
-# Seismic Edition
+# Quakescope (Seismic)
 
-Blipscope can also run as a live **earthquake radar**. It's built on the same polar view as the [Aviation Edition](https://github.com/Valar-Systems/Blipscope/wiki), but instead of aircraft it plots **earthquakes** by bearing and distance around your location — straight from the **keyless [USGS](https://earthquake.usgs.gov) feed**.
+Your Valar Scope can also run as a live **earthquake radar**. It's built on the same polar view as **[Blipscope](https://github.com/Valar-Systems/Blipscope/wiki)** (the Aviation edition), but instead of aircraft it plots **earthquakes** by bearing and distance around your location — straight from the **keyless [USGS](https://earthquake.usgs.gov) feed**.
 
-It's a **separate firmware build** for the same Blipscope hardware: flash the Seismic firmware and the device boots into the quake radar instead of the flight radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts.
+It's a **separate firmware build** for the same Valar Scopes hardware: flash the Quakescope firmware and the device boots into the quake radar instead of the flight radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts.
 
-> **Where the data comes from.** The Seismic Edition talks **directly to the USGS earthquake API** (the [FDSN event query](https://earthquake.usgs.gov/fdsnws/event/1/) service) — there is **no backend and no API key**, USGS data is open. It runs **two** bounded queries: a **worldwide "recent"** sweep (everything at or above your configured minimum magnitude, default M2.5) and a **radius‑bounded "near me"** query (with a lower, fixed M1.0 floor, so small local quakes still populate the radar). A large quake on the far side of the planet and a small one down the road both show up. Each query is capped at 60 results and (once the clock is set) scoped to the last 7 days to keep responses small; both poll about **every 2 minutes**, one request in flight at a time, with exponential backoff to a 10‑minute cap that keeps the last good readings on screen through a hiccup. An optional feed‑base URL can be set in config, but it's empty by default — the device goes direct to USGS.
+> **Where the data comes from.** Quakescope talks **directly to the USGS earthquake API** (the [FDSN event query](https://earthquake.usgs.gov/fdsnws/event/1/) service) — there is **no backend and no API key**, USGS data is open. It runs **two** bounded queries: a **worldwide "recent"** sweep (everything at or above your configured minimum magnitude, default M2.5) and a **radius‑bounded "near me"** query (with a lower, fixed M1.0 floor, so small local quakes still populate the radar). A large quake on the far side of the planet and a small one down the road both show up. Each query is capped at 60 results and (once the clock is set) scoped to the last 7 days to keep responses small; both poll about **every 2 minutes**, one request in flight at a time, with exponential backoff to a 10‑minute cap that keeps the last good readings on screen through a hiccup. An optional feed‑base URL can be set in config, but it's empty by default — the device goes direct to USGS.
 
 ## 🖥️ The screens
 
-The Seismic Edition mirrors the **Aviation radar**: three **swipe‑able** screens with a tap‑to‑inspect detail card. Swipe **left / right** to move between them; on the radar or list, **tap a quake** to open its card.
+Quakescope mirrors the **Aviation radar** (Blipscope): three **swipe‑able** screens with a tap‑to‑inspect detail card. Swipe **left / right** to move between them; on the radar or list, **tap a quake** to open its card.
 
 | Screen | What it shows |
 |---|---|
@@ -19,7 +19,7 @@ The Seismic Edition mirrors the **Aviation radar**: three **swipe‑able** scree
 
 ## 🚨 Alerts
 
-The Seismic Edition can push phone notifications via [ntfy](https://ntfy.sh) (see **[[Alerts and Watchlist]]** for how ntfy works). Set a topic and pick which triggers fire — each independently toggleable, and all **seeded at boot** so the existing backlog of quakes never pings you, only fresh ones:
+Quakescope can push phone notifications via [ntfy](https://ntfy.sh) (see **[[Alerts and Watchlist]]** for how ntfy works). Set a topic and pick which triggers fire — each independently toggleable, and all **seeded at boot** so the existing backlog of quakes never pings you, only fresh ones:
 
 - **Big quake worldwide** — any quake at or above a magnitude you choose (default **M ≥ 6.0**), anywhere on Earth.
 - **Quake near me** — a quake at or above a lower magnitude (default **M ≥ 4.0**) inside your radius. *(Needs a location set — it rides the "near me" feed.)*
@@ -29,7 +29,7 @@ Leave the topic blank to disable all alerts.
 
 ## ⚙️ Configuration
 
-Everything is set from the same web page as the radar — **[[Configuration Reference]]** explains how to open it. The Seismic build's page offers:
+Everything is set from the same web page as the radar — **[[Configuration Reference]]** explains how to open it. The Quakescope build's page offers:
 
 | Setting | Description |
 |---|---|
@@ -44,7 +44,7 @@ Changes apply live on **Save**, with no reboot — same as the radar.
 
 ## ⬆️ Getting it & updates
 
-The Seismic Edition is its own firmware image on its **own update channel**, so a device set up as Seismic only ever pulls Seismic firmware (and a radar device only pulls radar firmware) — the products never cross. Over‑the‑air updates otherwise work exactly as on the radar; see **[[Firmware Updates]]**.
+Quakescope is its own firmware image on its **own update channel**, so a device set up as Quakescope only ever pulls Quakescope firmware (and a radar device only pulls radar firmware) — the products never cross. Over‑the‑air updates otherwise work exactly as on the radar; see **[[Firmware Updates]]**.
 
 ## Related
 
@@ -53,4 +53,4 @@ The Seismic Edition is its own firmware image on its **own update channel**, so 
 - **[[Screens and Gestures]]** — the swipe/tap model this edition shares with the radar
 - **[[Clock and Brightness]]** — the auto‑dim this edition honours
 - **[[Network and Setup]]** — Wi‑Fi setup
-- **[[Space Edition]]** · **[[Birding Edition]]** · **[[STRATCOM Edition|EAM Monitor]]** — its sibling editions
+- **[[Orbitscope]]** · **[[Quillscope]]** · **[[Reelscope]]** · **[[Missileer]]** — its sibling editions
