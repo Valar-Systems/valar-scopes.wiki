@@ -39,7 +39,7 @@ This wiki is the full reference for everything the Valar Scopes line does. Use t
 - **🛰️ [[Orbitscope]]** — live space data. The ISS tracker, launch countdown, aurora gauge, alerts, and config are on its own page.
 - **🌐 [[Quakescope]]** — the USGS earthquake radar. Its Radar / List / Stats screens, detail card, alerts, and config are on its own page.
 - **🐦 [[Quillscope]]** — eBird notable sightings. Its hybrid radar + rotating screens, detail card, alerts, and config are on its own page.
-- **🎣 [[Reelscope]]** — the solunar fishing companion for fresh and salt water. Its bite dial, tide/barometer/wind/water screens, catch log, alerts, and config are on its own page.
+- **🎣 [[Reelscope]]** — the solunar fishing companion for fresh and salt water. Its bite dial, tide / river‑flow / water‑temperature / weather screens, alerts, and config are on its own page.
 - **🤖 [[Claudescope]]** — a live gauge for your Claude usage limits (session + weekly), fed by a small sidecar on your network. Its screens, the sidecar setup, alerts, and config are on its own page.
 
 They all reuse the same Wi‑Fi setup, web config, alerts, and over‑the‑air updates documented in the reference pages.
