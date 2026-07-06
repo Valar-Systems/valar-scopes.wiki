@@ -18,7 +18,7 @@ Quillscope combines both Valar Scopes navigation styles. Screens **auto‑rotate
 | **📍 Hotspot** | Your **nearest eBird hotspot** and how many species have been recorded there, so you know where to head. |
 | **🎯 Targets** | Your **target species** watchlist — the birds you've told it you're hoping to see — flagged when one turns up in the recent reports. |
 | **🔎 Detail card** | Tap any bird (on the Radar or Notable screen) for a card with the **species** (common and scientific name), **how many** were seen, the **location**, distance and bearing from you, and **how long ago** it was reported. |
-| **✨ Splash / 🕑 Clock** | A welcome card on cold start (with a setup hint if no key or location is set yet), and an idle **UTC clock** that honours the night [auto‑dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness). |
+| **✨ Splash / 🕑 Clock** | A welcome card on cold start (with a setup hint if no key or location is set yet), and an idle **UTC clock** that honours the night [auto‑dim](https://github.com/Valar-Systems/valar-scopes/wiki/Clock-and-Brightness). |
 
 ## 🚨 Alerts
 
@@ -36,7 +36,7 @@ Everything is set from the same web page as the radar — **[[Configuration Refe
 | Setting | Description |
 |---|---|
 | **eBird API token** | Your free key from [ebird.org/api/keygen](https://ebird.org/api/keygen). Sent as the `X-eBirdApiToken` header; masked once saved. Required before anything is polled. |
-| **Location** | Latitude / longitude — the centre of the radar and of every "nearby" query, and the basis for the day/night [auto‑dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness). Required before anything is polled. |
+| **Location** | Latitude / longitude — the centre of the radar and of every "nearby" query, and the basis for the day/night [auto‑dim](https://github.com/Valar-Systems/valar-scopes/wiki/Clock-and-Brightness). Required before anything is polled. |
 | **Radius** | How far the nearby queries reach, in km (default **25**, eBird's max is 50). |
 | **Lookback** | How many days back to consider a sighting "recent" (default **7**). |
 | **Target species** | A comma‑separated watchlist (e.g. *Painted Bunting, Snowy Owl*) — matched by name or code against recent reports for the Targets screen and the target alert. |

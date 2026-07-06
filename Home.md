@@ -15,7 +15,7 @@ This wiki is the full reference for everything the Valar Scopes line does. Use t
 | 🐦 | **[[Quillscope]]** *(Birding)* | A **notable‑sightings radar** — birds reported near you from eBird, on a tap‑to‑inspect radar plus rotating screens (notable ticker, day‑list, nearest hotspot, target species), with a ping when a rarity shows up. |
 | 🎣 | **[[Reelscope]]** *(Fishing)* | A **fishing companion** for fresh water and salt — an on‑device **solunar "best bite times"** dial, plus live tides, water temperature, barometer trend, and wind from keyless public feeds. |
 
-*More editions are on the roadmap — see the [README](https://github.com/Valar-Systems/Blipscope#more-editions-on-the-way).*
+*More editions are on the roadmap — see the [README](https://github.com/Valar-Systems/valar-scopes#more-editions-on-the-way).*
 
 ## Blipscope (Aviation) — features at a glance
 

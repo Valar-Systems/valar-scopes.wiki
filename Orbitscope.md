@@ -51,7 +51,7 @@ The monitor **auto‑rotates** through the screens below, pausing on whichever y
 | Screen | What it shows | Source |
 |---|---|---|
 | **Cosmic clocks** | An exotic time readout cycling three faces: **sidereal time** (local when a location is set, else Greenwich), **Mars time** (MTC + Mars Sol Date), and the **Julian date**. | On‑device from the clock + your location |
-| **Zulu (UTC) clock** | The idle screen — a large **UTC** clock (HH:MM:SS, 24‑hour). Honours the night [auto‑dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness), the same as the radar. Always available, so the rotation is never empty. | On‑device (NTP clock) |
+| **Zulu (UTC) clock** | The idle screen — a large **UTC** clock (HH:MM:SS, 24‑hour). Honours the night [auto‑dim](https://github.com/Valar-Systems/valar-scopes/wiki/Clock-and-Brightness), the same as the radar. Always available, so the rotation is never empty. | On‑device (NTP clock) |
 | **Splash** | A starfield welcome card — *a desk window into everything above you* — shown on a cold start, only until the first live feed lands. | Static |
 
 > **On the roadmap.** Orbitscope is built so each new screen is purely additive — a feed (or some on‑device math) plus a draw routine. Next up: a **Skywatch** sky‑dome plotting *every* satellite passing overhead — bright passes and Starlink trains, not just the ISS — reusing the same on‑device SGP4 propagator the *Next ISS pass* screen already runs.
@@ -77,7 +77,7 @@ Everything is set from the same web page as the radar — **[[Configuration Refe
 
 | Setting | Description |
 |---|---|
-| **Latitude / Longitude** | Your location. Optional, but it **unlocks the location‑aware screens and alerts**: the *Next ISS pass* and *Star map* screens, the "does the aurora reach you" check, the local sidereal clock, and the night [auto‑dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness). Without it, the non‑location screens still run. |
+| **Latitude / Longitude** | Your location. Optional, but it **unlocks the location‑aware screens and alerts**: the *Next ISS pass* and *Star map* screens, the "does the aurora reach you" check, the local sidereal clock, and the night [auto‑dim](https://github.com/Valar-Systems/valar-scopes/wiki/Clock-and-Brightness). Without it, the non‑location screens still run. |
 | **ntfy.sh topic + triggers** | The phone‑alert topic and the per‑trigger toggles (launch, aurora, flare, ISS overhead, asteroid; the DSN toggle is reserved). Blank topic = all alerts off. |
 | **Screens — order & enable** | A comma‑separated list of screen ids in rotation order; omit one to hide it. Valid ids: `iss, isspass, launch, kp, solarwind, scales, flare, aurora, dsn, deepspace, asteroid, humans, moon, starmap, eclipse, meteor, cosmic, splash, clock`. Leave it blank to rotate **all** screens in the default order. (A listed screen still only appears once its feed has data.) |
 | **Brightness / Auto‑dim** | The same backlight and night‑dim controls as the radar — at night (sun below the horizon at your location) the brightness is cut to a fifth. |

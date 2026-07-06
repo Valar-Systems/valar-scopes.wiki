@@ -4,7 +4,7 @@ Blipscope keeps itself up to date over the air (OTA) — there's nothing to plug
 
 ## How it works
 
-Every firmware build carries a version number. Blipscope checks Valar Systems' [GitHub Releases](https://github.com/Valar-Systems/Blipscope/releases) for the latest published version and compares it to what it's running. If the release is newer, it downloads the new firmware image, flashes it, and reboots into it automatically.
+Every firmware build carries a version number. Blipscope checks Valar Systems' [GitHub Releases](https://github.com/Valar-Systems/valar-scopes/releases) for the latest published version and compares it to what it's running. If the release is newer, it downloads the new firmware image, flashes it, and reboots into it automatically.
 
 Blipscope checks for updates:
 
@@ -15,9 +15,9 @@ Kits ship with firmware already installed and OTA enabled, so for most people up
 
 ## Manual / developer flashing
 
-If you want to build from source or flash a custom firmware over USB, the firmware lives in the [main repository](https://github.com/Valar-Systems/Blipscope) — see its README for PlatformIO build and upload instructions.
+If you want to build from source or flash a custom firmware over USB, the firmware lives in the [main repository](https://github.com/Valar-Systems/valar-scopes) — see its README for PlatformIO build and upload instructions.
 
 ## Related
 
 - **[[Home]]** — feature overview
-- [GitHub Releases](https://github.com/Valar-Systems/Blipscope/releases) — published firmware versions
+- [GitHub Releases](https://github.com/Valar-Systems/valar-scopes/releases) — published firmware versions

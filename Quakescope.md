@@ -1,6 +1,6 @@
 # Quakescope (Seismic)
 
-Your Valar Scope can also run as a live **earthquake radar**. It's built on the same polar view as **[Blipscope](https://github.com/Valar-Systems/Blipscope/wiki)** (the Aviation edition), but instead of aircraft it plots **earthquakes** by bearing and distance around your location — straight from the **keyless [USGS](https://earthquake.usgs.gov) feed**.
+Your Valar Scope can also run as a live **earthquake radar**. It's built on the same polar view as **[Blipscope](https://github.com/Valar-Systems/valar-scopes/wiki)** (the Aviation edition), but instead of aircraft it plots **earthquakes** by bearing and distance around your location — straight from the **keyless [USGS](https://earthquake.usgs.gov) feed**.
 
 It's a **separate firmware build** for the same Valar Scopes hardware: flash the Quakescope firmware and the device boots into the quake radar instead of the flight radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts.
 
@@ -33,7 +33,7 @@ Everything is set from the same web page as the radar — **[[Configuration Refe
 
 | Setting | Description |
 |---|---|
-| **Location** | Latitude / longitude — the centre of the radar, the centre of the "near me" query and alert, and the basis for the day/night [auto‑dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness). Without it you still get the worldwide List and Stats, but no radar or near‑me alerts. |
+| **Location** | Latitude / longitude — the centre of the radar, the centre of the "near me" query and alert, and the basis for the day/night [auto‑dim](https://github.com/Valar-Systems/valar-scopes/wiki/Clock-and-Brightness). Without it you still get the worldwide List and Stats, but no radar or near‑me alerts. |
 | **Minimum magnitude** | The smallest quake the **worldwide** feed fetches (default **2.5**) — raise it to cut noise. *(The "near me" feed uses its own fixed **M1.0** floor, so local micro‑quakes appear on the radar regardless of this setting.)* |
 | **Radius** | How far the "near me" query reaches, in km (default **500**, clamped 50–20000) — also the radar's outer‑ring distance scale. |
 | **ntfy.sh topic + triggers** | Phone‑alert topic and the three per‑trigger toggles, each with its own configurable magnitude threshold (big worldwide M≥6.0 / near me M≥4.0 / tsunami). |

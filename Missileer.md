@@ -21,7 +21,7 @@ The monitor auto-rotates through the screens below (dwelling ~8 s on each, pausi
 | **📻 Propagation** | The best HFGCS frequency to listen on right now and why, plus the solar flux index and K-index, crediting the solar-data source. When conditions are disturbed, a **space-weather banner** appears across the top — **RADIO BLACKOUT / HF DEGRADED** or **GEO STORM Gn** — warn- or alert-tinted. |
 | **🚀 ICBM window** | The next scheduled missile-test ("Glory Trip") window — designation, a live **T‑** countdown to the window opening, the site, and a source credit. Reads **IN WINDOW** once it opens; hidden when nothing is upcoming. |
 | **📋 Reference** | A static "what am I looking at" card: the HFGCS primary frequencies (4724 / 8992 / 11175 / 15016 kHz), what EAM and SKYKING mean, and the tempo legend. Always available (no feed needed), so the rotation is never empty. |
-| **🕑 Zulu clock** | The idle screen — a six-digit red seven-segment **UTC** clock (HH:MM:SS, 24-hour), drawn as real segments so it reads like an LED panel. Honours the [auto-dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness) at night, and the colons can blink (off by default). Between ticks it rotates a brief ambient line — today's EAM count, the longest quiet gap, your logbook total ("N logged"), and two bundled **sample** HFGCS heritage notes (placeholder text, not live or dated). |
+| **🕑 Zulu clock** | The idle screen — a six-digit red seven-segment **UTC** clock (HH:MM:SS, 24-hour), drawn as real segments so it reads like an LED panel. Honours the [auto-dim](https://github.com/Valar-Systems/valar-scopes/wiki/Clock-and-Brightness) at night, and the colons can blink (off by default). Between ticks it rotates a brief ambient line — today's EAM count, the longest quiet gap, your logbook total ("N logged"), and two bundled **sample** HFGCS heritage notes (placeholder text, not live or dated). |
 
 ## 🛩️ Command-post watch
 
@@ -58,7 +58,7 @@ Everything is set from the same web page as the radar — **[[Configuration Refe
 | Setting | Description |
 |---|---|
 | **EAM feed base URL** | The backend the device polls (defaults to the build's baked-in feed URL; the runtime value overrides it). |
-| **Latitude / Longitude** | Optional — used for the propagation day/night localisation, the command-post bearing/distance, and the solar [auto-dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness). |
+| **Latitude / Longitude** | Optional — used for the propagation day/night localisation, the command-post bearing/distance, and the solar [auto-dim](https://github.com/Valar-Systems/valar-scopes/wiki/Clock-and-Brightness). |
 | **Command-post source** | *adsb.lol via the feed* (default) or *OpenSky — your account*, with the OpenSky client ID / secret and ICAO24 watchlist shown when OpenSky is selected. The **secret is masked** on the page and only re-saved if you type a new one. |
 | **ntfy.sh topic + triggers** | Phone-alert topic and the four per-trigger toggles (new EAM, tempo, command post, space weather). |
 | **Palette** | Green or amber command-console colours. |

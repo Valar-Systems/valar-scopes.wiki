@@ -20,7 +20,7 @@ Reelscope uses the **hybrid** shell (like Quillscope): the enabled dials **auto�
 | **🌙 Moon** | The **Moon phase** and percent illumination that drive the solunar strength — a full or new Moon sharpens the majors. |
 | **☀️ Sun** | **Sunrise and sunset** (and twilight) for your location — the dawn and dusk edges most bites cluster around. |
 | **📓 Catch log** | Your logged catches, kept across reboots in their own storage — a running tally you can build over a season. |
-| **✨ Splash / 🕑 Clock** | A welcome card on cold start (with a setup hint until a location is set), and an idle **UTC clock** that honours the night [auto‑dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness). |
+| **✨ Splash / 🕑 Clock** | A welcome card on cold start (with a setup hint until a location is set), and an idle **UTC clock** that honours the night [auto‑dim](https://github.com/Valar-Systems/valar-scopes/wiki/Clock-and-Brightness). |
 
 ## 🚨 Alerts
 
@@ -38,7 +38,7 @@ Everything is set from the same web page as the radar — **[[Configuration Refe
 
 | Setting | Description |
 |---|---|
-| **Location** | Latitude / longitude — the basis for the solunar windows, the Sun and Moon rise/set, and the day/night [auto‑dim](https://github.com/Valar-Systems/Blipscope/wiki/Clock-and-Brightness). Required before the bite forecast runs. |
+| **Location** | Latitude / longitude — the basis for the solunar windows, the Sun and Moon rise/set, and the day/night [auto‑dim](https://github.com/Valar-Systems/valar-scopes/wiki/Clock-and-Brightness). Required before the bite forecast runs. |
 | **Water type** | Freshwater, saltwater, or both — which live screens the device rotates through. |
 | **USGS gauge** | A USGS Water Services **site number** for the freshwater river screen and its flow alert (leave blank for salt‑only). |
 | **NOAA station / buoy** | A NOAA CO‑OPS **tide station** (and optional NDBC **buoy id**) for the saltwater tide, water‑temperature, and wave screens (leave blank for fresh‑only). |
