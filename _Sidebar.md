@@ -10,6 +10,7 @@
 - 🐦 [[Quillscope]]
 - 🎣 [[Reelscope]]
 - 🤖 [[Claudescope]]
+- 🚗 [[Speedscope]]
 
 **Blipscope (Aviation) features**
 - [[Radar Display]]

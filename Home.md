@@ -15,6 +15,7 @@ This wiki is the full reference for everything the Valar Scopes line does. Use t
 | 🐦 | **[[Quillscope]]** *(Birding)* | A **notable‑sightings radar** — birds reported near you from eBird, on a tap‑to‑inspect radar plus rotating screens (notable ticker, day‑list, nearest hotspot, target species), with a ping when a rarity shows up. |
 | 🎣 | **[[Reelscope]]** *(Fishing)* | A **fishing companion** for fresh water and salt — an on‑device **solunar "best bite times"** dial, plus live tides, water temperature, barometer trend, and wind from keyless public feeds. |
 | 🤖 | **[[Claudescope]]** *(Claude usage)* | A live gauge for your **Claude usage limits** — your current **session** and **weekly** caps as ring/bar gauges with reset countdowns, plus a phone ping when a limit runs low. Reads your own Claude login through a small helper on your network. |
+| 🚗 | **[[Speedscope]]** *(Speed radar)* | A **desk speed‑radar** for your street — pairs over Wi‑Fi with a **[MiniSpeedCam](https://github.com/Valar-Systems/MiniSpeedCam)** on your network to show the last vehicle's speed, a live proximity gauge, recent passes, and today's count/top/average, with a ping when someone speeds. Keyless. |
 
 *More editions are on the roadmap — see the [README](https://github.com/Valar-Systems/valar-scopes#more-editions-on-the-way).*
 
@@ -41,6 +42,7 @@ This wiki is the full reference for everything the Valar Scopes line does. Use t
 - **🐦 [[Quillscope]]** — eBird notable sightings. Its hybrid radar + rotating screens, detail card, alerts, and config are on its own page.
 - **🎣 [[Reelscope]]** — the solunar fishing companion for fresh and salt water. Its bite dial, tide / river‑flow / water‑temperature / weather screens, alerts, and config are on its own page.
 - **🤖 [[Claudescope]]** — a live gauge for your Claude usage limits (session + weekly), fed by a small sidecar on your network. Its screens, the sidecar setup, alerts, and config are on its own page.
+- **🚗 [[Speedscope]]** — a desk speed‑radar that pairs with a MiniSpeedCam on your network. Its Last/Live/Recent/Today/Camera screens, alerts, and config are on its own page.
 
 They all reuse the same Wi‑Fi setup, web config, alerts, and over‑the‑air updates documented in the reference pages.
 
