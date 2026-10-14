@@ -13,6 +13,7 @@
 - 🚗 [[Speedscope]]
 
 **Blipscope (Aviation) features**
+- [[Assembly]]
 - [[Radar Display]]
 - [[Aircraft Details]]
 - [[Screens and Gestures]]
@@ -25,7 +26,6 @@
 - [[Network and Setup]]
 - [[Flight Data and Updates]]
 - [[Choosing an ADS-B Receiver]]
-- [[Assembly]]
 
 ---
 [Get a kit](https://valarsystems.com/products/blipscope)
