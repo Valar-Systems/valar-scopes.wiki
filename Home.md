@@ -23,6 +23,7 @@ This wiki is the full reference for everything the Valar Scopes line does. Use t
 
 | | Feature |
 |---|---|
+| 🔧 | **[[Assembly]]** — build the DIY Kit: every step with a picture, plus a printable PDF |
 | 📡 | **[[Radar Display]]** — live radar with sweep, directional aircraft, fading trails, altitude colours, and auto-highlighting of the nearest/highest/fastest contacts |
 | ✈️ | **[[Aircraft Details]]** — tap any aircraft for a detail card with photo, type, operator, registration, route, and live telemetry; pin one to keep tracking it |
 | 🖥️ | **[[Screens and Gestures]]** — swipe between the radar, a sortable list, and a stats screen; tap to inspect |

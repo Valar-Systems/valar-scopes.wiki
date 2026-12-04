@@ -13,7 +13,7 @@
 - 🚗 [[Speedscope]]
 
 **Blipscope (Aviation) features**
-- [[Assembly]]
+- 🔧 [[Assembly]] *(DIY Kit build guide)*
 - [[Radar Display]]
 - [[Aircraft Details]]
 - [[Screens and Gestures]]
