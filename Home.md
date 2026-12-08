@@ -57,7 +57,7 @@ They all reuse the same Wi‑Fi setup, web config, alerts, and over‑the‑air 
 
 The easiest way to build one is a kit, which includes the display module and the redesigned enclosure parts in one box. The hardware is the same across editions — you choose which edition to run by the firmware you flash.
 
-### 👉 [Order a Valar Scopes kit from Valar Systems](https://valarsystems.com/products/blipscope)
+### 👉 [Order a Valar Scopes kit from Valar Systems](https://valarsystems.com/products/blipscope-diy-kit)
 
 Assembly instructions live on the **[[Assembly]]** page.
 

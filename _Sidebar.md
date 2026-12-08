@@ -28,4 +28,4 @@
 - [[Choosing an ADS-B Receiver]]
 
 ---
-[Get a kit](https://valarsystems.com/products/blipscope)
+[Get a kit](https://valarsystems.com/products/blipscope-diy-kit)
