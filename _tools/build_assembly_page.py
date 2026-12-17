@@ -53,12 +53,12 @@ def inline(s):
     return html.unescape(s)
 
 
-def figure(fig):
+def figure(fig, pad='   '):
     src = re.search(r'src="([^"]+)"', fig).group(1)
     alt = html.unescape(re.search(r'alt="([^"]*)"', fig, re.S).group(1))
     cap = html.unescape(re.search(r'<figcaption>(.*?)</figcaption>', fig, re.S).group(1))
     name = src.rsplit('/', 1)[1]
-    return '<img src="%simages/build-guide-v5/%s" alt="%s" width="640">\n\n   *%s*' % (RAW, name, alt.replace('"', '&quot;'), cap)
+    return '<img src="%simages/build-guide-v5/%s" alt="%s" width="640">\n\n%s*%s*' % (RAW, name, alt.replace('"', '&quot;'), pad, cap)
 
 
 def convert(sec):
@@ -78,8 +78,9 @@ def convert(sec):
             for i, li in enumerate(re.findall(r'<li>(.*?)</li>', ol, re.S), 1):
                 figs = re.findall(r'<figure class="step">.*?</figure>', li, re.S)
                 text = inline(re.sub(r'<figure class="step">.*?</figure>', '', li, flags=re.S))
-                text = text.replace('\n\n', '\n\n   ')
-                items.append('%d. %s' % (i, text) + ''.join('\n\n   ' + figure(f) for f in figs))
+                pad = ' ' * len('%d. ' % i)   # an item's paragraphs indent to its text: 3 spaces for 1-9, 4 from 10
+                text = text.replace('\n\n', '\n\n' + pad)
+                items.append('%d. %s' % (i, text) + ''.join('\n\n' + pad + figure(f, pad) for f in figs))
             out.append('\n\n'.join(items))
         else:
             out.append('\n'.join('> ' + inline(p) for p in re.findall(r'<p>(.*?)</p>', note, re.S)))
