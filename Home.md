@@ -1,23 +1,8 @@
 # Valar Scopes Wiki
 
-**Valar Scopes** is a line of tiny desk gadgets: an ESP32-S3 driving a round touch display. One piece of hardware, but several **Editions** — each a separate firmware that turns the same screen into a window onto a different stream of live data, and pings your phone when something notable happens. They all share the same Wi‑Fi setup, web config page, persistent storage, over‑the‑air updates, and ntfy alerts; you just flash the Edition you want.
+**Blipscope** is a tiny desk flight radar: an ESP32-S3 driving a round touch display, with aircraft plotted around your location from public ADS‑B data, tap‑to‑inspect detail cards, a spotting logbook, and overhead alerts.
 
-This wiki is the full reference for everything the Valar Scopes line does. Use the sidebar, or jump in below.
-
-## The Editions
-
-| | Edition | What it shows |
-|---|---|---|
-| 📡 | **Blipscope** *(the original — Aviation)* | A live **flight radar** — aircraft plotted around your location from public ADS‑B data, with tap‑to‑inspect detail cards, a spotting logbook, and overhead alerts. The feature pages below cover it in full. |
-| 📟 | **[[Missileer]]** *(HFGCS / EAM)* | An **HFGCS Emergency Action Message** monitor — a command‑console ticker of nuclear‑command traffic, an activity gauge, Skyking codewords, an airborne‑command‑post watch, HF propagation, and ICBM‑test windows. |
-| 🛰️ | **[[Orbitscope]]** *(Space)* | Live **space data** — the **ISS** ground track, a **T‑minus countdown** to the next rocket launch, and a **geomagnetic aurora gauge**, straight from free public space APIs. |
-| 🌐 | **[[Quakescope]]** *(Seismic)* | A live **earthquake radar** — quakes plotted by bearing and distance from the keyless USGS feed, with magnitude rings, tap‑to‑inspect cards, and alerts for big, nearby, or tsunami‑flagged events. |
-| 🐦 | **[[Quillscope]]** *(Birding)* | A **notable‑sightings radar** — birds reported near you from eBird, on a tap‑to‑inspect radar plus rotating screens (notable ticker, day‑list, nearest hotspot, target species), with a ping when a rarity shows up. |
-| 🎣 | **[[Reelscope]]** *(Fishing)* | A **fishing companion** for fresh water and salt — an on‑device **solunar "best bite times"** dial, plus live tides, water temperature, barometer trend, and wind from keyless public feeds. |
-| 🤖 | **[[Claudescope]]** *(Claude usage)* | A live gauge for your **Claude usage limits** — your current **session** and **weekly** caps as ring/bar gauges with reset countdowns, plus a phone ping when a limit runs low. Reads your own Claude login through a small helper on your network. |
-| 🚗 | **[[Speedscope]]** *(Speed radar)* | A **desk speed‑radar** for your street — pairs over Wi‑Fi with a **[MiniSpeedCam](https://github.com/Valar-Systems/MiniSpeedCam)** on your network to show the last vehicle's speed, a live proximity gauge, recent passes, and today's count/top/average, with a ping when someone speeds. Keyless. |
-
-*More editions are on the roadmap — see the [README](https://github.com/Valar-Systems/valar-scopes#more-editions-on-the-way).*
+This wiki is the full reference for everything Blipscope does. Use the sidebar, or jump in below.
 
 ## Blipscope (Aviation) — features at a glance
 
@@ -35,9 +20,12 @@ This wiki is the full reference for everything the Valar Scopes line does. Use t
 | 🛰️ | **[[Flight Data and Updates]]** — where the data comes from, how often the radar refreshes, and how aircraft positions are predicted between updates |
 | 🛒 | **[[Choosing an ADS-B Receiver]]** — shopping guide for running your own local receiver: which dongle, antenna, and software to buy |
 
-## The other editions
-
 - **📟 [[Missileer]]** — the HFGCS / Emergency Action Message console. Its screens, the command‑post watch, alerts, and config are all on its own page.
+
+## Earlier Editions
+
+These pages are for people who already own one. They are no longer offered.
+
 - **🛰️ [[Orbitscope]]** — live space data. The ISS tracker, launch countdown, aurora gauge, alerts, and config are on its own page.
 - **🌐 [[Quakescope]]** — the USGS earthquake radar. Its Radar / List / Stats screens, detail card, alerts, and config are on its own page.
 - **🐦 [[Quillscope]]** — eBird notable sightings. Its hybrid radar + rotating screens, detail card, alerts, and config are on its own page.
@@ -51,11 +39,11 @@ They all reuse the same Wi‑Fi setup, web config, alerts, and over‑the‑air 
 
 1. **[[Network and Setup]]** — get your Valar Scope onto WiFi and pointed at your location.
 2. **[[Configuration Reference]]** — tune the display and data options to taste.
-3. Browse the feature pages above (Blipscope / Aviation), or the **[[Missileer]]** / **[[Orbitscope]]** / **[[Quakescope]]** / **[[Quillscope]]** / **[[Reelscope]]** pages, to discover everything your Edition can do.
+3. Browse the feature pages above to discover everything Blipscope can do.
 
 ## Get a Valar Scope
 
-The easiest way to build one is a kit, which includes the display module and the redesigned enclosure parts in one box. The hardware is the same across editions — you choose which edition to run by the firmware you flash.
+The easiest way to build one is a kit, which includes the display module and the redesigned enclosure parts in one box.
 
 ### 👉 [Order a Valar Scopes kit from Valar Systems](https://valarsystems.com/products/blipscope-diy-kit)
 
