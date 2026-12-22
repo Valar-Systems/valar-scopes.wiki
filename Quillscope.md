@@ -1,5 +1,7 @@
 # Quillscope (Birding)
 
+This Edition is no longer offered.
+
 Your Valar Scope can also run as a desk window onto the **birds being reported near you** — live from the **[Cornell Lab eBird API](https://ebird.org)**. It's a **hybrid** of the two Valar Scopes interface styles: a tap‑to‑inspect **radar** *and* a set of **rotating data screens**, so you can glance at a ticker of recent rarities or tap a blip on the map for the details.
 
 It's a **separate firmware build** for the same Valar Scopes hardware: flash the Quillscope firmware and the device boots into the sightings monitor instead of the radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts.

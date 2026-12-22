@@ -13,10 +13,6 @@ Blipscope checks for updates:
 
 Kits ship with firmware already installed and OTA enabled, so for most people updates simply arrive on their own.
 
-## Manual / developer flashing
-
-If you want to build from source or flash a custom firmware over USB, the firmware lives in the [main repository](https://github.com/Valar-Systems/valar-scopes) — see its README for PlatformIO build and upload instructions.
-
 ## Related
 
 - **[[Home]]** — feature overview

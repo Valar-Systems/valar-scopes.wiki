@@ -1,5 +1,7 @@
 # Orbitscope (Space)
 
+This Edition is no longer offered.
+
 Your Valar Scope can also run as **Orbitscope** — a desk window onto live **space data**. Instead of plotting aircraft, the round screen becomes a small mission console that cycles through a whole rack of glanceable readouts: where the **ISS** is right now and when it next passes over *you*, a **T‑minus countdown** to the next rocket launch, live **space‑weather** dials (solar wind, Kp, NOAA scales, X‑ray flares, aurora odds for your latitude), **deep‑space** boards (which NASA dish is talking to which probe, how far Voyager is), and a set of **computed‑on‑device** sky almanacs (a star map for your location, Moon phase, the next eclipse and meteor shower).
 
 It's a **separate firmware build** for the same Valar Scopes hardware: flash the Orbitscope firmware and the device boots into the space monitor instead of the radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts. The big round AMOLED is its natural home.

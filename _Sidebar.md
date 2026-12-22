@@ -5,6 +5,8 @@
 **Editions**
 - 📡 Blipscope *(Aviation — feature pages below)*
 - 📟 [[Missileer]]
+
+**Earlier Editions**
 - 🛰️ [[Orbitscope]]
 - 🌐 [[Quakescope]]
 - 🐦 [[Quillscope]]

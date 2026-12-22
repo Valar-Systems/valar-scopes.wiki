@@ -1,5 +1,7 @@
 # Speedscope (Speed radar)
 
+This Edition is no longer offered.
+
 Your Valar Scope can also run as a **desk speed‑radar for your street**. Pair it over Wi‑Fi with a **[MiniSpeedCam](https://github.com/Valar-Systems/MiniSpeedCam)** — a small radar speed camera — on the same network, and the round screen turns its readings into glanceable dials: the last vehicle's speed, a live "something's approaching" gauge, the recent passes, and the day's tally, with a phone ping when someone speeds.
 
 It's a **separate firmware build** for the same Valar Scopes hardware: flash the Speedscope firmware and the device boots into the speed console instead of the radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts.
@@ -36,17 +38,7 @@ curl http://minispeedcam.local/api/state
 
 If `/api/events` 404s, update the camera to **r1.1 or newer**.
 
-### 2. Flash the firmware
-
-Speedscope is its own PlatformIO build. From the firmware repo:
-
-```sh
-pio run -e blipscope-speed-s3-146 -t upload
-```
-
-(Kits can be re‑flashed to any edition at any time; see the repo's [Firmware section](https://github.com/Valar-Systems/valar-scopes#firmware) for the PlatformIO basics.) On first boot the device brings up its Wi‑Fi setup exactly like every other edition — see **[[Network and Setup]]**.
-
-### 3. Point the device at the camera
+### 2. Point the device at the camera
 
 Open the device's config page (**[[Configuration Reference]]** explains how) and set **Camera host** to the MiniSpeedCam's mDNS name (e.g. `MiniSpeedCam`) or its IP (e.g. `192.168.1.50`). The device resolves the name to an IP itself and starts polling; within a few seconds the splash gives way to your live dials.
 

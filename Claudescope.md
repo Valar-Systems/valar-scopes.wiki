@@ -1,5 +1,7 @@
 # Claudescope (Claude usage)
 
+This Edition is no longer offered.
+
 Your Valar Scope can also run as a **live gauge for your Claude usage limits** — the same **current‑session** and **weekly** caps you see in Claude Code's status bar and at [claude.ai/settings/usage](https://claude.ai/settings/usage), but glanceable on your desk so you can pace a long coding day without opening a menu. The round screen becomes a ring gauge for your rolling session limit and a set of bars for your weekly caps, each with a live countdown to when it resets — and it pings your phone when a limit runs low.
 
 It's a **separate firmware build** for the same Valar Scopes hardware: flash the Claudescope firmware and the device boots into the usage gauge instead of the radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts.
@@ -28,7 +30,7 @@ You'll do this once: **(1)** start the sidecar on a machine that has Claude Code
 
 **Requirements:** Python 3.8+ (standard library only — nothing to `pip install`) and **Claude Code installed and signed in** on this machine, so a token exists and stays refreshed. The machine needs to stay on and reachable from the same network as the device.
 
-The script lives in the firmware repo at [`tools/claudescope-sidecar/`](https://github.com/Valar-Systems/Blipscope/tree/main/tools/claudescope-sidecar). Run it:
+Run it:
 
 ```sh
 python3 sidecar.py
@@ -83,20 +85,9 @@ The sidecar is configured entirely through environment variables (all optional):
 | `429 rate‑limited` | Raise `CLAUDESCOPE_POLL_SECONDS` (60–120 s is plenty). |
 | Device stuck on the splash | Make sure the Sidecar URL is reachable *from the device's network* and `curl` returns `"valid": true`. |
 
-Full details are in the sidecar's own [README](https://github.com/Valar-Systems/Blipscope/tree/main/tools/claudescope-sidecar).
 </details>
 
-### 2. Flash the firmware
-
-Claudescope is its own PlatformIO build. From the firmware repo:
-
-```sh
-pio run -e blipscope-claude-s3-146 -t upload
-```
-
-(Kits can be re‑flashed to any edition at any time; see the repo's [Firmware section](https://github.com/Valar-Systems/Blipscope#firmware) for the PlatformIO basics.) On first boot the device brings up its Wi‑Fi setup exactly like every other edition — see **[[Network and Setup]]**.
-
-### 3. Point the device at the sidecar
+### 2. Point the device at the sidecar
 
 Open the device's config page (**[[Configuration Reference]]** explains how) and set the **Sidecar URL** to the address the sidecar printed — e.g. `http://192.168.1.50:8080`. Use the machine's LAN IP if `.local` names don't resolve on your network. A bare host/port is fine; the device appends `/usage.json`. Save, and within a few seconds the splash gives way to your live gauges.
 

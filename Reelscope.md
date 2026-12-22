@@ -1,5 +1,7 @@
 # Reelscope (Fishing)
 
+This Edition is no longer offered.
+
 Your Valar Scope can also run as a **fishing‑conditions console** for your water — covering **both freshwater and saltwater**, all from **free, keyless** public feeds. Its hero is an on‑device **solunar "best bite times"** band: the round screen becomes a 24‑hour dial marking the day's major and minor feeding windows, worked out from the Sun and Moon for your exact location with **no network at all**. On top of that it layers the live numbers anglers actually watch — river gauge or tide state, water temperature, and the barometric trend.
 
 It's a **separate firmware build** for the same Valar Scopes hardware: flash the Reelscope firmware and the device boots into the fishing console instead of the radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts. The solunar bite forecast at its core is fully on‑device and works the moment you set a location, and the live tide, river, water‑temperature, and weather screens light up as soon as you point it at a station.

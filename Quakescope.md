@@ -1,5 +1,7 @@
 # Quakescope (Seismic)
 
+This Edition is no longer offered.
+
 Your Valar Scope can also run as a live **earthquake radar**. It's built on the same polar view as **[Blipscope](https://github.com/Valar-Systems/valar-scopes/wiki)** (the Aviation edition), but instead of aircraft it plots **earthquakes** by bearing and distance around your location — straight from the **keyless [USGS](https://earthquake.usgs.gov) feed**.
 
 It's a **separate firmware build** for the same Valar Scopes hardware: flash the Quakescope firmware and the device boots into the quake radar instead of the flight radar. Everything else you already know carries over — Wi‑Fi setup, the web config page, persistent storage, over‑the‑air updates, and ntfy alerts.

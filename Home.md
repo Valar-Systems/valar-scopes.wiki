@@ -1,6 +1,6 @@
 # Valar Scopes Wiki
 
-**Valar Scopes** is a line of tiny open-source desk gadgets: an ESP32-S3 driving a round touch display. One piece of hardware, but several **Editions** — each a separate firmware that turns the same screen into a window onto a different stream of live data, and pings your phone when something notable happens. They all share the same Wi‑Fi setup, web config page, persistent storage, over‑the‑air updates, and ntfy alerts; you just flash the Edition you want.
+**Valar Scopes** is a line of tiny desk gadgets: an ESP32-S3 driving a round touch display. One piece of hardware, but several **Editions** — each a separate firmware that turns the same screen into a window onto a different stream of live data, and pings your phone when something notable happens. They all share the same Wi‑Fi setup, web config page, persistent storage, over‑the‑air updates, and ntfy alerts; you just flash the Edition you want.
 
 This wiki is the full reference for everything the Valar Scopes line does. Use the sidebar, or jump in below.
 
