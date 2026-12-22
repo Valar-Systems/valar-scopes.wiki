@@ -24,7 +24,7 @@ The sidecar is the only thing that ever touches your Claude credential. The devi
 
 ## 🛠️ Setup
 
-You'll do this once: **(1)** start the sidecar on a machine that has Claude Code signed in, **(2)** flash the Claudescope firmware, **(3)** point the device at the sidecar.
+You'll do this once: **(1)** start the sidecar on a machine that has Claude Code signed in, **(2)** point the device at the sidecar.
 
 ### 1. Run the sidecar
 

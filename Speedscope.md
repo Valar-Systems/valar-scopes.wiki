@@ -26,7 +26,7 @@ The device just polls two plain JSON pages on your network and draws them. All t
 
 ## 🛠️ Setup
 
-**(1)** have a MiniSpeedCam running (firmware **r1.1+** for the pass list), **(2)** flash the Speedscope firmware, **(3)** point the device at the camera.
+**(1)** have a MiniSpeedCam running (firmware **r1.1+** for the pass list), **(2)** point the device at the camera.
 
 ### 1. The camera
 
