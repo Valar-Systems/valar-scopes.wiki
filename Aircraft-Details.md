@@ -9,7 +9,7 @@ Tap an aircraft on the **radar** (or a row on the **list** screen) to open its d
 The detail card has two pages:
 
 - **Photo page** — leads with a photo of the actual aircraft (or aircraft type) when one is available, plus a compact summary.
-- **Data page** — the full readout: callsign, ICAO address, type and full model name, operator, registration, origin country, altitude, ground speed, vertical rate, heading, and squawk.
+- **Data page** — the full readout: callsign, ICAO address, type and full model name, operator, registration, origin country, altitude, ground speed, vertical rate, heading, and squawk (with your own receiver or OpenSky account).
 
 Tap the card to flip from the photo page to the data page; tap again to close it. (If there's no photo, tapping just closes the card.)
 
