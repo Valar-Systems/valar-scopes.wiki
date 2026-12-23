@@ -4,7 +4,7 @@ Blipscope can call your attention to two kinds of aircraft: ones squawking an em
 
 ## Emergency squawk alerts
 
-Aircraft broadcast a four-digit transponder code ("squawk"). Three codes are reserved worldwide for emergencies, and Blipscope flags them automatically — no configuration needed. When a contact in range is squawking one of these, it gets an expanding red "ping" ring and a permanent red label:
+Aircraft broadcast a four-digit transponder code ("squawk"). Three codes are reserved worldwide for emergencies, and Blipscope flags them automatically — no configuration needed. Emergency alerts work with your own receiver or OpenSky account. When a contact in range is squawking one of these, it gets an expanding red "ping" ring and a permanent red label:
 
 | Squawk | Label | Meaning |
 |---|---|---|
