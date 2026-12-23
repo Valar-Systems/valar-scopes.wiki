@@ -20,6 +20,8 @@ This wiki is the full reference for everything Blipscope does. Use the sidebar, 
 | 🛰️ | **[[Flight Data and Updates]]** — where the data comes from, how often the radar refreshes, and how aircraft positions are predicted between updates |
 | 🛒 | **[[Choosing an ADS-B Receiver]]** — shopping guide for running your own local receiver: which dongle, antenna, and software to buy |
 
+## Missileer
+
 - **📟 [[Missileer]]** — the HFGCS / Emergency Action Message console. Its screens, the command‑post watch, alerts, and config are all on its own page.
 
 ## Earlier Editions
@@ -37,15 +39,13 @@ They all reuse the same Wi‑Fi setup, web config, alerts, and over‑the‑air 
 
 ## New here?
 
-1. **[[Network and Setup]]** — get your Valar Scope onto WiFi and pointed at your location.
+1. **[[Network and Setup]]** — get your Blipscope onto Wi-Fi and pointed at your location.
 2. **[[Configuration Reference]]** — tune the display and data options to taste.
 3. Browse the feature pages above to discover everything Blipscope can do.
 
-## Get a Valar Scope
+## Get a Blipscope
 
-The easiest way to build one is a kit, which includes the display module and the redesigned enclosure parts in one box.
-
-### 👉 [Order a Valar Scopes kit from Valar Systems](https://valarsystems.com/products/blipscope-diy-kit)
+Buy one [assembled and tested](https://valarsystems.com/products/blipscope), or build it yourself from the [DIY Kit](https://valarsystems.com/products/blipscope-diy-kit).
 
 Assembly instructions live on the **[[Assembly]]** page.
 
