@@ -39,7 +39,7 @@ They all reuse the same Wi‑Fi setup, web config, alerts, and over‑the‑air 
 
 ## New here?
 
-1. **[[Network and Setup]]** — get your Blipscope onto Wi-Fi and pointed at your location.
+1. **[[Network and Setup]]** — get your Blipscope onto Wi-Fi, set your location and verify it.
 2. **[[Configuration Reference]]** — tune the display and data options to taste.
 3. Browse the feature pages above to discover everything Blipscope can do.
 

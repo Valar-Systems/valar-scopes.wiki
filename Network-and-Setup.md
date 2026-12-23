@@ -10,6 +10,8 @@ On first boot Blipscope broadcasts its own WiFi hotspot. Each device's hotspot h
 2. A configuration page opens automatically (if it doesn't, open a browser).
 3. Enter your home WiFi credentials and save.
 4. Blipscope restarts and joins your network.
+5. It then shows a QR code. With your phone back on your home Wi-Fi, scan it to open the settings page. Press **Use my location**, then **Share my location** in the window that opens.
+6. Back on the settings page, press **Verify this device** if you see it, and tick the box in the window that opens. You do this once. Until then, Blipscope Cloud sends no aircraft and the radar stays empty, even with the right location.
 
 > Blipscope's ESP32-C3 is **2.4 GHz only** and cannot see 5 GHz networks. If your router uses one name for both bands, that's fine — it'll use the 2.4 GHz band.
 
